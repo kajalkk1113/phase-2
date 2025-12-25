@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+     background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  color: #333;
+  margin: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2em;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: white;
+  padding: 10px 0;
+}
+nav a {
+  text-decoration: none;
+  color: #1e3a8a;
+  font-weight:bolder;
+  margin: 0 20px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background: #d572a5;
+  color: white;
+  transform: scale(1.05);
+}
+
+
+#h1 {
+  text-align: center;
+  color: #222;
+  font-size: 2.8em;
+  margin: 15px auto;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 30px;
+  list-style: none;
+}
+
+
+.course-card {
+     background: #d0e2fa;
+  font-size: x-large;
+  width:auto;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  padding:20px;
+}
+
+ .course-card:hover {
+  transform: rotateY(360deg);
+     transition:2s ease-in;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+     background: linear-gradient(135deg, #dbeafe, #c7d3e1);
+  
+}
+
+.course-card h2 {
+  color: #00796b;
+  font-size: 1.8em;
+  margin-bottom: 10px;
+  border-left: 6px solid #00796b;
+  padding-left: 12px;
+}
+
+.course-card p {
+  color: #555;
+  font-size: 1em;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.course-card ul {
+  list-style: disc;
+  margin-left: 25px;
+  color: #444;
+  font-size: 0.95em;
+}
+
+footer{
+  text-align: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 0;
+  font-size: 1.5em;
+  margin-top: 30px;
+}
+
+@media (max-width: 1024px) {
+  .course-list {
+    grid-template-columns: 1fr;
+  }
+   nav {
+    flex-wrap: wrap;
+  }
+  nav a {
+    margin: 8px;
+  }
+
+  h1 {
+    font-size: 2.2em;
+  }
+
+  .course-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  
+   nav {
+    flex-wrap: wrap;
+  }
+  nav a {
+    margin: 8px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  .course-card {
+    padding: 20px;
+  }
+}

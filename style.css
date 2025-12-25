@@ -1,0 +1,106 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  color: #1e293b;
+}
+
+header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2em;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: white;
+  padding: 10px 0;
+}
+nav a {
+  text-decoration: none;
+  color: #1e3a8a;
+  font-weight:bolder;
+  margin: 0 20px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background: #d572a5;
+  color: white;
+  transform: scale(1.05);
+}
+
+.welcome {
+  text-align: center;
+  padding: 60px 20px;
+   max-width: 600px;
+  margin: 10px auto;
+  color: #334155;
+  font-size: 1.3em;
+}
+
+ h2 {
+  font-size: 2em;
+  color: #1e3a8a;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px 60px;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: all 1s ease;
+}
+.card:hover {
+  background-color: #edcbdd;
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(193, 123, 123, 0.984);
+}
+
+h3 {
+  color: #1d4ed8;
+  font-size: 1.4em;
+}
+
+footer{
+  text-align: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 0;
+  font-size: 1.5em;
+}
+
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+  }
+  nav a {
+    margin: 8px;
+  }
+  .cards {
+    padding: 20px;
+  }
+  
+}
+

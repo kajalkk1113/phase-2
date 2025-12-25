@@ -1,0 +1,151 @@
+body{
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  margin: 0;
+}
+header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+ header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: white;
+  padding: 10px 0;
+}
+nav a {
+  text-decoration: none;
+  color: #1e3a8a;
+  font-weight:bolder;
+  margin: 0 20px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background: #d572a5;
+  color: white;
+  transform: scale(1.05);
+}
+
+table{
+   width:50vw;
+   height: 40vh;
+    margin: auto;
+    border-collapse: collapse;
+    box-shadow: 0 5px 20px black; 
+    border: 2px solid black;
+}
+     
+h1{
+    font-size: 60px;
+    text-align: center;
+}
+
+th{
+    background-color:  #f9d7c2;
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    color: #421875;
+    border: 2px solid #821356;
+
+}
+
+
+td{
+    border: 2px solid #821356;
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+    color: #4b1a86;
+}
+
+tr:nth-child(even){
+    background-color: #cfaae5;
+}
+
+tr:hover{
+    background-color: #e099b4;
+}
+
+button{
+    display: block;
+    margin:50px auto;
+    border-radius: 8px;
+    background-color: #228afa;
+}
+
+a{
+    text-decoration: none;
+    padding:10px;
+    font-weight: bold;
+    color:white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+nav button:hover{
+    background-color: #266bbb;
+    color:black;
+}
+
+footer{
+  text-align: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 0;
+  font-size: 1.5em;
+  margin-top: 40px;
+}
+
+
+
+@media (max-width: 1024px) {
+  table {
+    width: 50vw;
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+  }
+  nav a {
+    margin: 8px;
+  }
+
+  h1 {
+    font-size: 2.2em;
+  }
+}
+
+@media (max-width: 480px) {
+  table{
+    width: 50vw;
+    font-size: 16px;
+    padding: 10px ;
+  }
+  
+   nav {
+    flex-wrap: wrap;
+  }
+  nav a {
+    margin: 8px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+}
